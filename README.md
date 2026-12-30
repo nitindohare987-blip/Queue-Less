@@ -106,23 +106,3 @@ Example response:
   "timestamp": "2026-12-29T07:35:00.000Z"
 }
 ```
-
-## 15-Day Incremental Roadmap
-
-| Day | Focus | Status |
-| --- | --- | --- |
-| 1 | Project foundation, Git setup, monorepo structure, `/api/health`, starter UI | Done |
-| 2 | Database foundation (SQLite, migrations, core schema & models) | Planned |
-| 3 | Queue management API (create, list, read, update, status toggle) | Planned |
-| 4 | Digital token API (issue token, position check, cancel token) | Planned |
-| 5 | Queue progression API (call next, serving, completed, no-show transitions) | Planned |
-| 6 | Frontend foundation (routing, layout shell, API client, reusable UI primitives) | Planned |
-| 7 | Admin/staff queue setup UI | Planned |
-| 8 | Customer join-queue flow | Planned |
-| 9 | Customer live token view | Planned |
-| 10 | Staff counter console | Planned |
-| 11 | Real-time updates (SSE / WebSockets) | Planned |
-| 12 | Estimated wait time calculation & display | Planned |
-| 13 | Authentication & staff roles | Planned |
-| 14 | Public lobby display board & UX polish | Planned |
-| 15 | End-to-end testing, hardening & release documentation | Planned |
